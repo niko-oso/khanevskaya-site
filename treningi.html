@@ -1198,6 +1198,14 @@ footer .f-legal a{display:inline;padding:0}
 /* buttons: text + arrow as one group in the centre, 16px apart (header button keeps its compact gap) */
 .btn{justify-content:center !important}
 @media (min-width:361px){.btn:not(.hdr .btn){gap:16px}}
+/* hero facts on phones: three in a row, number above its caption */
+@media (max-width:620px){
+  .hfacts{grid-template-columns:repeat(3,auto);justify-content:space-between;gap:12px}
+  .hfacts li{flex-direction:column;align-items:flex-start;gap:6px}
+}
+@media (max-width:374px){.hfacts{gap:8px}.hfacts b{font-size:24px}.hfacts span{font-size:12px}}
+@media (max-width:345px){.hfacts b{font-size:22px}.hfacts span{font-size:11px}}
+@media (max-width:330px){.hfacts span{white-space:normal}}
 </style>
 </head>
 <body>
