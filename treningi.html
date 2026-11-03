@@ -1195,6 +1195,9 @@ footer .f-legal a{display:inline;padding:0}
 /* desktop hero h1: max 2 lines — font shrinks so the longest line fits the text column */
 @media (min-width:861px){.hero-c{container-type:inline-size}.hero-c #heroTitle{max-width:none;font-size:min(clamp(48px,min(6.4vw,11vh),104px),11.7cqi)}}
 @media (min-width:861px) and (max-width:1100px){.hero-c #heroTitle{font-size:min(clamp(48px,6.4vw,72px),11.7cqi)}}
+/* buttons: text + arrow as one group in the centre, 16px apart (header button keeps its compact gap) */
+.btn{justify-content:center !important}
+@media (min-width:361px){.btn:not(.hdr .btn){gap:16px}}
 </style>
 </head>
 <body>

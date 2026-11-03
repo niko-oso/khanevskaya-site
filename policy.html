@@ -969,6 +969,9 @@ footer a[aria-current="page"]{color:var(--ink);font-weight:500}
   .pg-school .hero-split .hero-c{padding-top:44px !important;padding-bottom:44px !important}
 }
 @media (max-width:860px){.hero-split .portrait{z-index:2}}
+/* buttons: text + arrow as one group in the centre, 16px apart (header button keeps its compact gap) */
+.btn{justify-content:center !important}
+@media (min-width:361px){.btn:not(.hdr .btn){gap:16px}}
 </style>
 </head>
 <body>
